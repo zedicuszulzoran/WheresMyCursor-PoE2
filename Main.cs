@@ -36,6 +36,11 @@ public class Main : BaseSettingsPlugin<Settings>
             return;
         }
 
+        if (windows.WorldMap.IsVisible)
+        {
+            return;
+        }
+
         if (windows.AtlasTreePanel.IsVisible)
         {
             return;
